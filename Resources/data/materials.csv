@@ -1,0 +1,12 @@
+name,su,sy,e,density,nu,fatigue_ratio,family,confirm,note
+EN8 (080M40) cond. T,700,465,205000,7850,0.29,0.5,carbon,true,Condition T ruling section up to ~63 mm. Normalised bar is lower.
+EN24 (817M40) cond. T,850,635,205000,7850,0.29,0.5,alloy,true,Condition T. Check the condition and section size.
+EN36 (655M13) core,880,630,205000,7850,0.29,0.5,alloy,true,Case-hardening steel; core strength depends on heat treatment.
+C45 (SAE 1045) normalised,585,340,205000,7850,0.29,0.5,carbon,true,Medium-carbon machinery shaft steel (IS 1570 45C8).
+4140 (42CrMo4) QT,900,680,205000,7850,0.29,0.5,alloy,true,Quenched & tempered Cr-Mo alloy shaft steel.
+4340 (34CrNiMo6) QT,1050,850,205000,7850,0.29,0.5,alloy,true,High-strength Ni-Cr-Mo alloy shaft steel.
+SS304,515,205,193000,8000,0.29,0.4,austenitic,false,ASTM A240 minimums.
+SS316,515,205,193000,8000,0.29,0.4,austenitic,false,ASTM A240 minimums.
+SS316L,485,170,193000,8000,0.29,0.4,austenitic,false,ASTM A240 minimums.
+SS904L,490,220,190000,7950,0.30,0.4,austenitic,false,ASTM A240 / B625 minimums (UNS N08904).
+Duplex 2205,655,450,200000,7800,0.30,0.45,duplex,false,ASTM A240 minimums (UNS S32205).
