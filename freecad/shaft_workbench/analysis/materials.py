@@ -12,7 +12,7 @@ import csv
 import os
 from dataclasses import dataclass
 
-_CSV_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "Resources", "data", "materials.csv")
+_CSV_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "resources", "data", "materials.csv")
 
 
 @dataclass

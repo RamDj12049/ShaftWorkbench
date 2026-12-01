@@ -12,8 +12,8 @@
 import copy
 import math
 
-from shaftwb.analysis import beam, fatigue
-from shaftwb.analysis.beam import Section
+from ..analysis import beam, fatigue
+from ..analysis.beam import Section
 
 DEFAULT_CRITERIA = {
     "n_yield": 1.5,        # minimum static safety factor against yielding
@@ -444,7 +444,7 @@ def compute_balancing(total_mass_kg, speed_rpm, balance_grade):
 
 def compute_interference_fits(data, material, xs, res, out=None, hub_ratio=2.0, mu=0.12):
     """Lamé interference fit check against H7 hub for steps with interference/transition fits."""
-    from shaftwb import tolerances
+    from .. import tolerances
     tols = list(data.get("tolerances") or [])
     d_list, l_list = data["diameters"], data["lengths"]
     rows = []

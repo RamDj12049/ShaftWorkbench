@@ -332,7 +332,7 @@ def _export_shaft_brep(shaft_obj, data, brep_path):
         return
     import FreeCAD as App
     import Part
-    from shaftwb.shaft_object import _profile_wire
+    from ..shaft_object import _profile_wire
     steps = list(zip(data["diameters"], data["lengths"], data.get("fillets", [0.0] * len(data["diameters"]))))
     wire, _ = _profile_wire(steps)
     solid = Part.Face(wire).revolve(App.Vector(0, 0, 0), App.Vector(1, 0, 0), 360)

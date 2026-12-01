@@ -4,9 +4,9 @@
 import FreeCAD as App
 import FreeCADGui as Gui
 
-from shaftwb import paths
-from shaftwb.shaft_object import make_shaft, is_shaft
-from shaftwb.task_panel import ShaftTaskPanel
+from . import paths
+from .shaft_object import make_shaft, is_shaft
+from .task_panel import ShaftTaskPanel
 
 
 def _selected_shaft():
@@ -78,7 +78,7 @@ class MakeDrawingCommand:
         shaft = self._find_shaft()
         if shaft is None:
             return
-        from shaftwb.drawing import DrawingBuilder
+        from .drawing import DrawingBuilder
         param = App.ParamGet("User parameter:BaseApp/Preferences/Mod/ShaftWorkbench")
         first_angle = param.GetString("Projection", "first") != "third"
         builder = DrawingBuilder(shaft, first_angle=first_angle)

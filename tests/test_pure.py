@@ -5,8 +5,8 @@ import os
 import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-from shaftwb import standards
-from shaftwb.profile import build_profile
+from freecad.shaft_workbench import standards
+from freecad.shaft_workbench.profile import build_profile
 
 
 def close(a, b, tol=1e-9):

@@ -4,7 +4,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-from shaftwb import tolerances as t
+from freecad.shaft_workbench import tolerances as t
 
 # (diameter, code, (upper, lower)) - well-known values in mm
 CASES = [

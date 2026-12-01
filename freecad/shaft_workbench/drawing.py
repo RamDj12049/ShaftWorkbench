@@ -14,8 +14,8 @@ every stage runs at once.
 
 import FreeCAD as App
 
-from shaftwb import paths, standards
-from shaftwb.drawing_plan import choose_scale, notes_text_size, plan_drawing, wrap_notes
+from . import paths, standards
+from .drawing_plan import choose_scale, notes_text_size, plan_drawing, wrap_notes
 
 VIEW_X, VIEW_Y = 594.5, 400.0       # centre of the view on the A0 sheet (mm)
 NOTES_X, NOTES_Y = 45.0, 806.0      # top-left corner of the notes block (mm)

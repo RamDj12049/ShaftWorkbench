@@ -6,8 +6,8 @@ import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 
-from shaftwb import drawing_plan, standards, tolerances
-from shaftwb.analysis import checks, duty, fatigue, materials, pdf_report, summary
+from freecad.shaft_workbench import drawing_plan, standards, tolerances
+from freecad.shaft_workbench.analysis import checks, duty, fatigue, materials, pdf_report, summary
 
 
 def test_tolerance_guide_is2709_and_bearings():
@@ -125,7 +125,7 @@ def test_standards_grooves_and_splines():
 def test_applications_and_icons_and_cross_holes():
     apps = [a["application"] for a in duty.load_applications()]
     assert "Axial flow circulation pump" in apps
-    from shaftwb import paths
+    from freecad.shaft_workbench import paths
     for p in (paths.ICON_NEW, paths.ICON_EDIT, paths.ICON_DRAWING):
         assert os.path.isfile(p), "missing icon: %s" % p
 

@@ -9,8 +9,8 @@ import os
 import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-from shaftwb.analysis import checks
-from shaftwb.analysis.materials import MATERIALS
+from freecad.shaft_workbench.analysis import checks
+from freecad.shaft_workbench.analysis.materials import MATERIALS
 
 KGF = 9.80665
 

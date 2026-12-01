@@ -5,9 +5,9 @@ import os
 import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-from shaftwb.analysis import checks, duty
-from shaftwb.analysis.materials import MATERIALS
-from shaftwb.analysis.summary import summary_text
+from freecad.shaft_workbench.analysis import checks, duty
+from freecad.shaft_workbench.analysis.materials import MATERIALS
+from freecad.shaft_workbench.analysis.summary import summary_text
 
 
 def near(a, b, rel=1e-6):

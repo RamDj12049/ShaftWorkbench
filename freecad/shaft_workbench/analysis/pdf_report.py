@@ -14,7 +14,7 @@ Combines:
 import datetime
 import html
 
-from shaftwb.analysis import report_plots
+from ..analysis import report_plots
 
 
 def _esc(val):
@@ -554,7 +554,7 @@ def write_pdf_report(pdf_path, data, out, info=None, ccx_res=None, title="Shaft 
     from reportlab.lib.pagesizes import A4
     from reportlab.lib.styles import getSampleStyleSheet
     from reportlab.platypus import Paragraph, SimpleDocTemplate, Spacer
-    from shaftwb.analysis.summary import summary_text
+    from ..analysis.summary import summary_text
 
     doc = SimpleDocTemplate(pdf_path, pagesize=A4)
     styles = getSampleStyleSheet()

@@ -5,8 +5,8 @@ import os
 import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-from shaftwb.analysis import checks, fatigue
-from shaftwb.analysis.materials import MATERIALS
+from freecad.shaft_workbench.analysis import checks, fatigue
+from freecad.shaft_workbench.analysis.materials import MATERIALS
 
 EN24 = MATERIALS["EN24 (817M40), cond. T"]
 

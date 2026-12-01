@@ -13,8 +13,8 @@ import tempfile
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 
-from shaftwb.analysis import calculix_fem, checks, duty, pdf_report, report_plots
-from shaftwb.analysis.materials import MATERIALS
+from freecad.shaft_workbench.analysis import calculix_fem, checks, duty, pdf_report, report_plots
+from freecad.shaft_workbench.analysis.materials import MATERIALS
 
 
 def _sample_case():

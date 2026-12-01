@@ -12,7 +12,7 @@ import csv
 import math
 import os
 
-DATA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "Resources", "data")
+DATA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "resources", "data")
 
 HOURS = [
     ("intermittent", "Intermittent (3 - 5 hours/day)"),

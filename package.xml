@@ -1,65 +1,35 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <package format="1" xmlns="https://wiki.freecad.org/Package_Metadata">
-
-  <!-- ───────────────────────────────────────────────────────────
-       FreeCAD Shaft Workbench — package.xml
-       Required by FreeCAD Addon Manager (FreeCAD 0.21+)
-       Update <maintainer>, <url type="repository">, and <version>
-       before submitting to FreeCAD/FreeCAD-addons.
-       ─────────────────────────────────────────────────────────── -->
-
   <name>ShaftWorkbench</name>
+  <description>FreeCAD workbench for designing industrial stepped and tapered transmission shafts with integrated 1D Beam FEM, fatigue checks (DE-Goodman/Gerber/ASME), ISO 281 bearing life, IS 2709 tolerance guide, DIN 471 grooves, DIN 5480 splines, and CalculiX 3D FEM.</description>
+  <version>1.0.1</version>
+  <date>2026-12-01</date>
 
-  <description>
-    FreeCAD workbench for designing industrial stepped and tapered
-    transmission shafts. Features include:
-    - 1D Euler-Bernoulli Beam FEM (shear, bending moment, deflection,
-      von Mises stress diagrams)
-    - Shigley fatigue checks: DE-Goodman, DE-Gerber, DE-ASME Elliptic
-    - ISO 281 Bearing Life L10h (Ball and Roller)
-    - IS 2709 / ISO 286 / Bearing Table 6.9 Preferred Tolerance Guide
-    - Lame Interference Fit Check (auto from fit code)
-    - ISO 1940-1 Dynamic Balancing (G1.0 to G16)
-    - DIN 471 Circlip Grooves (auto-sized, 3D solid)
-    - DIN 5480 Involute Splines (auto-sized, 3D solid)
-    - IS 2048 / DIN 6885 Keyways with non-collinear angle support
-    - Transverse Cross Holes for positive locking (screw conveyors)
-    - Insert Step Before (without deleting entire shaft)
-    - Multiple Load Cases (Starting / Peak multiplier)
-    - Gear force auto-computation (Ft, Fr, Fa)
-    - Shaft mass and rotor mass calculation
-    - Material CSV library with custom save GUI
-    - FreeCAD Spreadsheet Export
-    - 3D CalculiX (ccx) FEM with Gmsh C3D10 meshing
-    - TechDraw A0 drawing with staggered dimensions, BOM, callouts
-    - PDF report (A4, schematic + 4-panel diagrams + verdict table)
-    - Applications database (pumps, fans, compressors, conveyors, etc.)
-  </description>
+  <content>
+    <workbench>
+      <classname>ShaftWorkbench</classname>
+      <name>Shaft</name>
+      <description>Design stepped and tapered shafts and check them for strength.</description>
+    </workbench>
+  </content>
 
-  <version>1.0.0</version>
-  <date>2026-11-30</date>
-
-  <!-- Maintainer -->
   <maintainer email="aksdev2002@yahoo.com">RamDj12049</maintainer>
+  <author email="aksdev2002@yahoo.com">RamDj12049</author>
 
-  <license file="LICENSE">LGPL-2.1-or-later</license>
+  <license file="LICENSE-Code">LGPL-2.1-or-later</license>
 
-  <url type="repository">https://github.com/RamDj12049/ShaftWorkbench</url>
-  <url type="readme">https://github.com/RamDj12049/ShaftWorkbench/blob/main/README.md</url>
+  <url type="repository" branch="main">https://github.com/RamDj12049/ShaftWorkbench</url>
+  <url type="readme">https://raw.githubusercontent.com/RamDj12049/ShaftWorkbench/main/README.md</url>
   <url type="bugtracker">https://github.com/RamDj12049/ShaftWorkbench/issues</url>
 
-  <!-- Minimum FreeCAD version required -->
-  <freecadmin>0.21</freecadmin>
-  <!-- Leave freecadmax empty to mean "all future versions" -->
-  <freecadmax/>
+  <icon>freecad/shaft_workbench/resources/icons/shaft_new.svg</icon>
 
-  <!-- Icon shown in Addon Manager (relative to package root) -->
-  <icon>Resources/icons/shaft_new.svg</icon>
+  <freecadmin>1.1.0</freecadmin>
+  <pythonmin>3.11</pythonmin>
 
-  <!-- Python class name that FreeCAD uses to load this workbench -->
-  <classname>ShaftWorkbench</classname>
+  <depend type="python">numpy</depend>
+  <depend type="python" optional="true">matplotlib</depend>
 
-  <!-- Tags help users find the addon in searches -->
   <tag>shaft</tag>
   <tag>mechanical design</tag>
   <tag>FEM</tag>
@@ -69,5 +39,4 @@
   <tag>transmission</tag>
   <tag>pump</tag>
   <tag>engineering</tag>
-
 </package>

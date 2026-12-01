@@ -7,7 +7,7 @@ import os
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 
-from shaftwb.profile import build_profile
+from freecad.shaft_workbench.profile import build_profile
 
 
 def _pts(segments):
@@ -108,7 +108,7 @@ def test_checks_average_diameter():
         "holes": [],
     }
     # We import without FreeCAD — checks.py only uses math + beam.
-    from shaftwb.analysis.checks import build_sections
+    from freecad.shaft_workbench.analysis.checks import build_sections
     sections, xs = build_sections(data)
     # Step 1 midpoint at x=50, frac=0.5, d_local = 40 + 0.5*(30-40) = 35
     s1 = next(s for s in sections if s["step"] == 1)

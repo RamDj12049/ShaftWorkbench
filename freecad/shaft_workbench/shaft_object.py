@@ -23,8 +23,8 @@ Conventions
 import FreeCAD as App
 import Part
 
-from shaftwb import paths, standards
-from shaftwb.profile import build_profile
+from . import paths, standards
+from .profile import build_profile
 
 DEFAULT_STEPS = [(30.0, 50.0), (40.0, 80.0), (35.0, 60.0)]  # (diameter, length) in mm
 
@@ -323,7 +323,7 @@ class ViewProviderShaft:
 
     def doubleClicked(self, vobj):
         import FreeCADGui as Gui
-        from shaftwb.task_panel import ShaftTaskPanel
+        from .task_panel import ShaftTaskPanel
 
         Gui.Control.showDialog(ShaftTaskPanel(vobj.Object))
         return True

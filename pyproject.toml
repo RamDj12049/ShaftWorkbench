@@ -1,0 +1,11 @@
+[project]
+name = "ShaftWorkbench"
+version = "1.0.1"
+description = "FreeCAD workbench for stepped and tapered transmission shaft design and strength verification"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "LGPL-2.1-or-later"
+maintainers = [
+    { name = "RamDj12049", email = "aksdev2002@yahoo.com" },
+]
+keywords = ["freecad", "shaft", "fem", "fatigue", "engineering"]

@@ -15,7 +15,7 @@ Dimensioning follows ISO 129-1:
     or, for a threaded step, with the thread designation.
 """
 
-from shaftwb import tolerances
+from . import tolerances
 
 ISO_SCALES = [50, 20, 10, 5, 2, 1, 0.5, 0.2, 0.1, 0.05, 0.02, 0.01]
 
@@ -241,7 +241,7 @@ def plan_drawing(data, scale, reference_step=None):
             dashed("Hole %d wall" % number, (face, side * rb), (bottom, side * rb))
         tip = h.get("tip") or 0.0
         if tip > 0:
-            from shaftwb import standards
+            from . import standards
             cone = standards.hole_cone_length(h["drill"], tip)
             for side in (1, -1):
                 dashed("Hole %d point" % number, (bottom, side * rb), (bottom + sign * cone, 0.0))

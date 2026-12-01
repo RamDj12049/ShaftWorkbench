@@ -4,7 +4,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-from shaftwb.drawing_plan import choose_scale, notes_text_size, plan_drawing, scale_text, wrap_notes
+from freecad.shaft_workbench.drawing_plan import choose_scale, notes_text_size, plan_drawing, scale_text, wrap_notes
 
 P502 = {
     "diameters": [45, 50, 50, 60, 50, 47.5, 35, 38.1],

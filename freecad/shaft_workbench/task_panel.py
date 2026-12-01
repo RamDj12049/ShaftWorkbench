@@ -5,8 +5,8 @@ import FreeCAD as App
 import FreeCADGui as Gui
 from PySide import QtCore, QtGui, QtWidgets
 
-from shaftwb import standards, tolerances
-from shaftwb.profile import build_profile
+from . import standards, tolerances
+from .profile import build_profile
 
 RED = QtGui.QColor(255, 170, 170)
 BLACK = QtGui.QColor(0, 0, 0)
@@ -240,7 +240,7 @@ class ShaftTaskPanel:
             "screw conveyors). Offset 'auto' = middle of the step. Angle: 0 = top (+Z), "
             "90 = front (+Y).")
 
-        from shaftwb.analysis_tabs import AnalysisTabs
+        from .analysis_tabs import AnalysisTabs
         self.analysis = AnalysisTabs(self)
 
         self.preview = ProfileView()

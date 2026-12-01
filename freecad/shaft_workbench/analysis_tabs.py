@@ -6,9 +6,9 @@ import json
 
 from PySide import QtCore, QtGui, QtWidgets
 
-from shaftwb.analysis import checks, duty as dutymod
-from shaftwb.analysis.materials import MATERIALS
-from shaftwb.analysis.summary import summary_text
+from .analysis import checks, duty as dutymod
+from .analysis.materials import MATERIALS
+from .analysis.summary import summary_text
 
 GREEN = QtGui.QColor(190, 235, 190)
 RED = QtGui.QColor(255, 170, 170)
@@ -291,7 +291,7 @@ class AnalysisTabs:
         self._changed()
 
     def _save_custom_material(self):
-        from shaftwb.analysis.materials import Material, save_custom_material
+        from .analysis.materials import Material, save_custom_material
         name, ok = QtWidgets.QInputDialog.getText(
             self.panel.form, "Save custom material", "Material name:")
         if not ok or not name.strip():
@@ -538,7 +538,7 @@ class AnalysisTabs:
                                            "Supports / Components tabs first.")
             return
         try:
-            from shaftwb.drawing import collect_shaft_data
+            from .drawing import collect_shaft_data
             data = collect_shaft_data(pnl.obj)
             material = material_from_duty(d)
             inputs, info = dutymod.build_engine_inputs(data, d, material)
@@ -555,7 +555,7 @@ class AnalysisTabs:
         if self.ccx_check.isChecked():
             try:
                 QtWidgets.QApplication.setOverrideCursor(QtCore.Qt.WaitCursor)
-                from shaftwb.analysis import calculix_fem
+                from .analysis import calculix_fem
                 ccx_res = calculix_fem.run_calculix(data, inputs, material, shaft_obj=pnl.obj)
             except Exception as err:
                 Box.warning(pnl.form, "Shaft - 3D CalculiX FEM",
@@ -582,7 +582,7 @@ class AnalysisTabs:
             path += ".pdf"
         try:
             QtWidgets.QApplication.setOverrideCursor(QtCore.Qt.WaitCursor)
-            from shaftwb.analysis import pdf_report
+            from .analysis import pdf_report
             title = "%s - Engineering & FEM Report" % (getattr(pnl.obj, "Label", None) or "Shaft")
             pdf_report.write_pdf_report(path, data, out, info=info, ccx_res=ccx_res, title=title)
         except Exception as err:
@@ -601,7 +601,7 @@ class AnalysisTabs:
             return
         data, out, info, ccx_res = self.last_output
         try:
-            from shaftwb.analysis.spreadsheet_export import export_to_spreadsheet
+            from .analysis.spreadsheet_export import export_to_spreadsheet
             sheet = export_to_spreadsheet(pnl.obj.Document, data, out, info=info, ccx_res=ccx_res)
         except Exception as err:
             Box.warning(pnl.form, "Shaft - Spreadsheet", "Could not export spreadsheet:\n\n%s" % err)
